@@ -3,6 +3,10 @@
   cursor: url("/assets/images/default-wii.cur"), auto;
 }
 
+html,body {
+  height: 100%;
+}
+
 body {
   background-color: #fff;
 }
@@ -177,11 +181,8 @@ button:hover {
   }
   
   a:hover {
-    color:#77C9F3;
-    font-size:11px;
-    font-weight:none;
-    font-family:tahoma,arial,sans-serif;
     text-decoration:underline;
+    cursor: pointer;
   }
 
   .light-blue{
