@@ -1,0 +1,117 @@
+<td id="sidebar" valign="top">
+    <table width="105" cellspacing="0" cellpadding="0" border="0">
+        <tbody>
+            <tr>
+                <td>
+                    <table class="dashedtable" width="100%" cellspacing="0" cellpadding="2">
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <table width="100%" cellspacing="0" cellpadding="2" border="0">
+                                        <tbody>
+                                            <tr>
+                                                <td class="white darkbluebg">My Socials</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                    <div class="center">
+                                        <table width="95%" cellspacing="0" cellpadding="0" border="0">
+                                            <tbody>
+                                                {% for item in page.sidebarlinks %}
+                                                <tr>
+                                                    <td valign="top">
+                                                        <table width="auto" cellspacing="0" cellpadding="0" border="0">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <td class="center">
+                                                                        <a href="{{ item.url }}">
+                                                                            <button>
+                                                                                {{ item.title }}
+                                                                            </button>
+                                                                        </a>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                    </td>
+                                                </tr>
+                                                {% endfor %}
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table width="105" cellspacing="0" cellpadding="0" border="0">
+        <tbody>
+            <tr>
+                <td>
+                    <table class="dashedtable" width="100%" cellspacing="0" cellpadding="2">
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <center>
+                                        <table width="95%" cellspacing="0" cellpadding="0" border="0">
+                                            <tbody>
+                                                <tr>
+                                                    <td valign="top">
+                                                        <table width="auto" cellspacing="0" cellpadding="0" border="0">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <td style="text-align: center">
+                                                                        <div class="light-blue">© 2025-{{
+                                                                            page.published-year }} Ian Hiew</div>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td valign="top">
+                                                        <table width="auto" cellspacing="0" cellpadding="0" border="0">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <td>
+                                                                        <div class="light-blue">100% AI-free!
+                                                                        </div>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td valign="top">
+                                                        <table width="auto" cellspacing="0" cellpadding="0" border="0">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <td>
+                                                                        <a href="https://www.firefox.com">
+                                                                            <img src="/assets/images/firefox.png"
+                                                                                style="width: auto;">
+                                                                        </a>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                        <p></p>
+                                    </center>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</td>

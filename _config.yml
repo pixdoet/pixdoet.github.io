@@ -1,0 +1,22 @@
+defaults:
+    -
+        scope:
+            path: ""
+        values:
+            layout: "default"
+            published-year: "2026"
+
+            # sidebar links
+            sidebarlinks:
+                - 
+                    title: "YouTube"
+                    url: "https://www.youtube.com/@Pixdoet"
+                -
+                    title: "Reddit"
+                    url: "https://old.reddit.com/u/pixdoet"
+                -
+                    title: "GitHub"
+                    url: "https://www.github.com/pixdoet"
+                -
+                    title: "LinkedIn"
+                    url: "https://www.linkedin.com/in/jun-ian-hiew-259538375/"
