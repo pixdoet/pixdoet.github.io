@@ -13,7 +13,12 @@ info_boxes:
 
       But they must be one thing, and MUST be: <span class="stacked-rainbow-text goofy-font" style="font-size:1.2em;">fun</span>!
 
-      <div class="light-blue">Coming soon...</div>
+      <div class="light-blue">More coming soon...</div>
+  - title: "My WebToys"
+    content: |
+      <a href="/webtoys/kdodge"><strong>Kahooi Dodge</strong></a>
+
+      My first "video game" ever made, from 2019! Powered by [Ruffle](https://ruffle.rs/).
 ---
 
 {% for box in page.info_boxes %}

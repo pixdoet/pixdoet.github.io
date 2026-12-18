@@ -1,0 +1,24 @@
+---
+layout: default
+title: Kahooi Dodge WebToy
+
+info_boxes:
+  - title: "Kahooi Dodge"
+    content: |
+      My first "video game" ever made, from 2019! Made with Scratch 2.0. Found this sitting in my Google Drive from 7 years ago.
+      
+      Powered by [Ruffle](https://ruffle.rs/).
+  - title: ""
+    content: |
+      <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+      <embed src="/assets/webtoys/kahooi_dodge.swf" style="width: 100%;">
+---
+
+{% for box in page.info_boxes %}
+  {% include infobox.html title=box.title content=box.content %}
+{% endfor %}
+
+<!--
+  Start ruffle section -
+  Include script for Ruffle
+-->
