@@ -7,6 +7,7 @@ defaults:
         values:
             layout: "default"
             published-year: "2026"
+            navbar-title: "Ian's Homepage!"
 
             # sidebar links
             sidebarlinks:
@@ -22,3 +23,12 @@ defaults:
                 -
                     title: "LinkedIn"
                     url: "https://www.linkedin.com/in/jun-ian-hiew-259538375/"
+            
+            # navbar links
+            navbarlinks:
+                -
+                    title: "homepage"
+                    url: "/"
+                -
+                    title: "webtoys"
+                    url: "/webtoys"

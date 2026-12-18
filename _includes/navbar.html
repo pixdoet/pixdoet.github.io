@@ -30,7 +30,7 @@
                                         <tr>
                                             <td>
                                                 <h1>
-                                                    Ian's Homepage!
+                                                    {{ page.navbar-title }}
                                                 </h1>
                                             </td>
                                         </tr>
@@ -41,11 +41,9 @@
                                         <tr height="21">
                                             <!-- Unneeded padding thingy? -->
                                             <!-- <td bgcolor=#3B5998 width=10>&nbsp;</td> -->
-                                            <td class="darkbluebg" valign="bottom"><a class="menu" href="/">homepage</a>
-                                            </td>
-                                            <td class="darkbluebg" valign="bottom"><a class="menu"
-                                                    href="/about.html">about</a>
-                                            </td>
+                                            {% for item in page.navbarlinks %}
+                                                <td class="darkbluebg" valign="bottom"><a class="menu" href="{{ item.url }}">{{ item.title }}</a></td>
+                                            {% endfor %}
                                             <td class="darkbluebg" width="100%"></td>
                                         </tr>
                                     </tbody>
