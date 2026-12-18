@@ -32,3 +32,6 @@ defaults:
                 -
                     title: "webtoys"
                     url: "/webtoys"
+                -
+                    title: "contact"
+                    url: "/contact"
