@@ -11,7 +11,7 @@ info_boxes:
 
       They might be <strong style="font-size: 1.5em;">BIG</strong>, or they might be <span style="font-size: 0.85em;">smol</span>. 
 
-      But they must be one thing, and MUST be: <span style="font-size:1.2em; font-family: 'Comic Sans Ms', 'Comic Sans', cursive;">fun</span>!
+      But they must be one thing, and MUST be: <span class="stacked-rainbow-text goofy-font" style="font-size:1.2em;">fun</span>!
 
       <div class="light-blue">Coming soon...</div>
 ---
